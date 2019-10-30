@@ -1,5 +1,0 @@
-# [[https://github.com/shannon-nicholas/test1/wiki/OKLO-SmartTravel|Home]]
-## This is a sub-heading 
-# This is a heading 
-## This is a sub-heading
-### This is a sub sub-heading 
