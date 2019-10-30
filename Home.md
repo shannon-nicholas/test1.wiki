@@ -1,1 +1,1 @@
-Welcome to the test1 wiki!
+# This is the home page of the documentation. 
