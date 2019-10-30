@@ -1,5 +1,5 @@
-1. [Home](https://github.com/shannon-nicholas/test1/wiki/OKLO-SmartTravel)
+1. Home
 
-    1.1. [Child](https://github.com/shannon-nicholas/test1/wiki/OKLO-SmartTravel)
+2. Child 
 
-        1.1.1. [Child](https://github.com/shannon-nicholas/test1/wiki/OKLO-SmartTravel)
+    2.1. Child 
