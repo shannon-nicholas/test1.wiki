@@ -1,4 +1,4 @@
 This is a test
 
 
-![](C:\Users\Lapstore.lk\Pictures\Screenshots\Screenshot (81).png)
+![PIC](https://image.shutterstock.com/image-photo/beautiful-landscape-mountain-layer-morning-600w-753385105.jpg)
