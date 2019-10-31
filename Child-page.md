@@ -1,5 +1,9 @@
 This is the child page of the home page 
 
+-----
+
+Below are html codes
+
 
 <dl>
   <dt>Definition list</dt>
